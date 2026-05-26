@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "cd dtsports_snooker && npm install",
+  "buildCommand": "cd dtsports_snooker && npm run build",
+  "outputDirectory": "dtsports_snooker/.next"
+}

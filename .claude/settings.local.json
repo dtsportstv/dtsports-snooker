@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"/Users/dannytran/Downloads/Colorado Snooker Open Groups.pdf\" \"/Users/dannytran/Library/CloudStorage/Dropbox/DT Sports TV/apps/_groups.pdf\")",
+      "Bash(cp \"/Users/dannytran/Downloads/Colorado Open Player Pack.pdf\" \"/Users/dannytran/Library/CloudStorage/Dropbox/DT Sports TV/apps/_player_pack.pdf\")",
+      "Bash(cp \"/Users/dannytran/Downloads/DT Sports Match Schedule.pdf\" \"/Users/dannytran/Library/CloudStorage/Dropbox/DT Sports TV/apps/_match_schedule.pdf\")",
+      "Bash(mv app/admin/_actions/* \"app/admin/\\(authed\\)/_actions/\")",
+      "Bash(mv app/admin/_components/* \"app/admin/\\(authed\\)/_components/\")",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(cp .env.example .env.local)",
+      "Bash(PORT=3007 timeout 30 npx next dev --port 3007)",
+      "Bash(grep -o \"DT Sports Snooker\\\\|Table scoring\\\\|Admin\\\\|OBS overlay\\\\|Live score\" /tmp/snooker-home.html | sort -u)",
+      "Bash(node scripts/login-link.mjs danny@dqtran.com)",
+      "Bash(rm \"/Users/dannytran/Library/CloudStorage/Dropbox/DT Sports TV/apps/dtsports_snooker/app/admin/\\(authed\\)/[slug]/players/_components/AddPlayerForm.tsx\" && echo \"removed orphan AddPlayerForm.tsx\")",
+      "Bash(npm run *)",
+      "Bash(PORT=3010 npx next dev --port 3010)",
+      "Bash(curl -s -o /tmp/snooker_home.html -w \"HTTP %{http_code} | %{size_download} bytes | %{time_total}s\\\\n\" http://localhost:3000/)",
+      "Bash(grep -oE '<title>[^<]*</title>|<h1[^>]*>[^<]*</h1>|<h2[^>]*>[^<]*</h2>' /tmp/snooker_home.html | head -20)",
+      "Bash(ls /var/folders/tr/6kh6xk7s0s7ff41nym69408r0000gn/T/next-panic-*.log 2>/dev/null | tail -3)",
+      "Bash(rm -f /var/folders/tr/6kh6xk7s0s7ff41nym69408r0000gn/T/next-panic-*.log && rm -rf \"/Users/dannytran/Library/CloudStorage/Dropbox/DT Sports TV/apps/dtsports_snooker/dtsports_snooker/.next\" && echo \"cleared\")",
+      "Bash(curl -s -o /dev/null -w \"first request: HTTP %{http_code} in %{time_total}s\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"post-touch request: HTTP %{http_code} in %{time_total}s\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"post-touch2 request: HTTP %{http_code} in %{time_total}s\\\\n\" http://localhost:3000/)",
+      "Bash(ln -sfn ../dtsports_snooker/node_modules/next node_modules/next)",
+      "Bash(curl -s -o /tmp/snooker2.html -w \"first: HTTP %{http_code} | %{size_download} bytes\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"after-touch1: HTTP %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"after-touch2: HTTP %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"after-layout-touch: HTTP %{http_code}\\\\n\" http://localhost:3000/)"
+    ]
+  }
+}
